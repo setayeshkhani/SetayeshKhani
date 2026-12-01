@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi, I'm Setayesh Khani 👋
 
-<!--
-**setayeshkhani/SetayeshKhani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student
 
-Here are some ideas to get you started:
+💻 Python Learner | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+👩‍💻 About Me
+
+I'm a Computer Engineering student passionate about programming and technology.
+
+I'm currently learning Python and developing my programming skills through practical projects.
+
+I enjoy solving problems, learning new technologies, and building creative applications.
+
+🛠️ Technologies & Tools
+
+- Python
+- Git & GitHub
+- Visual Studio Code
+
+🌱 Currently Learning
+
+- Python Programming
+- Object-Oriented Programming
+- Game Development with Pygame
+
+🎯 Goals
+
+- Build real-world programming projects
+- Improve my problem-solving skills
+- Become a professional software developer
+
+---
+
+⭐ Thanks for visiting my profile!
+
